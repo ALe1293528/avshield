@@ -106,6 +106,5 @@ avshield/
 | `AVSHIELD_C2_HOST/PORT`                                                          | B 系回连 listener（默认 127.0.0.1:4444） |
 | `AVSHIELD_VMP_CLI`                                                               | M8 VMProtect CLI 路径               |
 
-## 效果测试
 
 
